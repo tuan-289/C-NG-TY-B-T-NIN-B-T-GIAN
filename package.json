@@ -1,0 +1,14 @@
+{
+  "name": "hieu-tuan-auto-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HIẾU TUẤN AUTO – Doanh Nghiệp Ô Tô AI 3D",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c yellow,cyan \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

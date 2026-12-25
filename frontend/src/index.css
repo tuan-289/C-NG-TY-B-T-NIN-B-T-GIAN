@@ -1,0 +1,202 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background-color: #07111F;
+    color: #E2E8F0;
+    color-scheme: dark;
+  }
+
+  /* Unified Dark Luxury Enterprise defaults for forms */
+  input,
+  select,
+  textarea {
+    color-scheme: dark;
+  }
+}
+
+/* Dark Luxury Glassmorphism overrides for consistent Manhattan Enterprise UI across all views & modals */
+.dark-enterprise .bg-white,
+.dark-enterprise .bg-white\/95,
+.dark-enterprise .bg-white\/90,
+.dark-enterprise .bg-white\/85 {
+  background-color: rgba(16, 30, 50, 0.9) !important;
+  color: #E2E8F0;
+  backdrop-filter: blur(12px);
+}
+
+.dark-enterprise .bg-slate-50,
+.dark-enterprise .bg-slate-50\/90,
+.dark-enterprise .bg-slate-100,
+.dark-enterprise .bg-slate-200,
+.dark-enterprise .bg-\[\#F3F6FB\] {
+  background-color: rgba(11, 23, 40, 0.88) !important;
+  color: #CBD5E1;
+}
+
+.dark-enterprise .border-slate-200,
+.dark-enterprise .border-slate-200\/90,
+.dark-enterprise .border-slate-200\/80,
+.dark-enterprise .border-slate-100,
+.dark-enterprise .border-slate-300 {
+  border-color: rgba(34, 211, 238, 0.22) !important;
+}
+
+.dark-enterprise .text-\[\#0B1730\],
+.dark-enterprise .text-slate-900,
+.dark-enterprise .text-slate-800 {
+  color: #F1F5F9 !important;
+}
+
+.dark-enterprise .text-slate-700,
+.dark-enterprise .text-slate-600 {
+  color: #CBD5E1 !important;
+}
+
+.dark-enterprise .text-slate-500 {
+  color: #94A3B8 !important;
+}
+
+.dark-enterprise .text-\[\#9A7412\] {
+  color: #FDE68A !important;
+}
+
+.dark-enterprise .hover\:bg-slate-100:hover,
+.dark-enterprise .hover\:bg-slate-200\/70:hover {
+  background-color: rgba(34, 211, 238, 0.12) !important;
+}
+
+.dark-enterprise .bg-\[\#FFFBEB\],
+.dark-enterprise .bg-\[\#FFF7DC\] {
+  background-color: rgba(212, 175, 55, 0.14) !important;
+  color: #FEF3C7 !important;
+}
+
+.dark-enterprise .bg-emerald-50,
+.dark-enterprise .bg-emerald-50\/70 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+
+.dark-enterprise .bg-sky-50,
+.dark-enterprise .bg-cyan-50,
+.dark-enterprise .bg-cyan-50\/70 {
+  background-color: rgba(34, 211, 238, 0.12) !important;
+}
+
+.dark-enterprise .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+}
+
+.dark-enterprise .bg-orange-50 {
+  background-color: rgba(249, 115, 22, 0.16) !important;
+}
+
+.dark-enterprise .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.16) !important;
+}
+
+.dark-enterprise .bg-pink-50 {
+  background-color: rgba(236, 72, 153, 0.14) !important;
+}
+
+.dark-enterprise .text-emerald-900,
+.dark-enterprise .text-emerald-800,
+.dark-enterprise .text-emerald-700 {
+  color: #6EE7B7 !important;
+}
+
+.dark-enterprise .text-sky-800,
+.dark-enterprise .text-cyan-900,
+.dark-enterprise .text-cyan-800,
+.dark-enterprise .text-cyan-700 {
+  color: #67E8F9 !important;
+}
+
+.dark-enterprise .text-indigo-800,
+.dark-enterprise .text-indigo-950,
+.dark-enterprise .text-indigo-700 {
+  color: #C7D2FE !important;
+}
+
+.dark-enterprise .text-orange-800 {
+  color: #FDBA74 !important;
+}
+
+.dark-enterprise .text-amber-700,
+.dark-enterprise .text-amber-800 {
+  color: #FCD34D !important;
+}
+
+.dark-enterprise .text-pink-900 {
+  color: #FBCFE8 !important;
+}
+
+.dark-enterprise input,
+.dark-enterprise select,
+.dark-enterprise textarea {
+  background-color: rgba(7, 17, 31, 0.85) !important;
+  color: #F1F5F9 !important;
+  border-color: rgba(34, 211, 238, 0.28) !important;
+}
+
+.dark-enterprise input::placeholder,
+.dark-enterprise textarea::placeholder {
+  color: #64748B !important;
+}
+
+.dark-enterprise table thead {
+  background-color: rgba(7, 17, 31, 0.9) !important;
+  color: #67E8F9 !important;
+}
+
+.dark-enterprise table tbody tr:hover {
+  background-color: rgba(34, 211, 238, 0.06);
+}
+
+.dark-enterprise .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(34, 211, 238, 0.14) !important;
+}
+
+/* Smooth glass card glow */
+.cyan-glow {
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.28), 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dark-enterprise main > div {
+  animation: fadeInUp 0.28s ease-out;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07111F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(34, 211, 238, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
